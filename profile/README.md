@@ -18,43 +18,27 @@
 
 ---
 
-We design **open-source biomedical hardware — from sensor to signal.** Open boards for
-physiological sensing (ECG, PPG, SpO₂, respiration, bio-impedance, temperature and more),
-the libraries to drive them, and the software to see the data — so makers, researchers and
-clinicians can build on transparent, hackable, well-documented tools instead of black boxes.
+**Open-source biomedical hardware — from sensor to signal.** Open boards for physiological sensing (ECG, PPG, SpO₂, respiration, bio-impedance, temperature), the libraries to drive them, and the software to see the data.
 
 ## 🩺 What we build
 
-- **HealthyPi** — open-source patient-monitoring platforms: the wrist-worn **HealthyPi Move** wearable, the ultralight screenless variant, and the **HealthyPi HAT kits** that turn a Raspberry Pi into a full vital-signs monitor (ECG, respiration, SpO₂, PPG, temperature). Next-gen **HealthyPi 6** is on Crowd Supply.
-- **Biomedical sensor breakouts** — small, Qwiic/STEMMA-friendly boards for the industry's key front-ends: single- and multi-lead **ECG**, **PPG + ECG**, **bio-impedance**, **respiration**, body **temperature**, and high-resolution **ADCs**. Arduino and Raspberry Pi libraries included (MicroPython on select boards).
-- **OpenView 3** — our completely rebuilt, open-source companion app for **Windows, macOS, Linux, iOS and Android**. Connect a ProtoCentral board over **USB, BLE or Wi-Fi** to stream live signals, plot them in real time, record and replay sessions, and push firmware updates — one app for the whole line-up.
-- **Sensything** — a wireless sensing platform family (biosignals, capacitive, environmental) for rapid data collection without wiring up a microcontroller from scratch.
-- **Dev tools & accessories** — Qwiic cabling, converters and breakouts that make the rest of the ecosystem easy to prototype with.
+- **HealthyPi** — open patient-monitoring platforms: the **HealthyPi Move** wearable, the ultralight screenless variant, and the **HAT kits** that turn a Raspberry Pi into a full vital-signs monitor. **HealthyPi 6** is on Crowd Supply.
+- **Sensor breakouts** — Qwiic/STEMMA boards for ECG, PPG + ECG, bio-impedance, respiration, temperature and high-resolution ADCs, with Arduino, Raspberry Pi and MicroPython libraries.
+- **OpenView 3** — our open-source app (Windows · macOS · Linux · iOS · Android) to stream, plot, record and update firmware over USB, BLE or Wi-Fi.
+- **Sensything** — a wireless platform for biosignal, capacitive and environmental sensing without building a microcontroller from scratch.
 
 ## 🔓 Open by default
 
-Everything we ship is meant to be read, modified and reused.
-
-- **Hardware** — design files licensed under **CERN-OHL-P v2**.
-- **Firmware, libraries & apps** — **MIT** licensed.
-- Schematics, board files, datasheets and getting-started guides live alongside the code in these repositories and at **[protocentral.com/docs](https://protocentral.com/docs)**.
+Hardware under **CERN-OHL-P v2**, firmware & libraries under **MIT**. Datasheets, board files and getting-started guides live with the code and at **[protocentral.com/docs](https://protocentral.com/docs)**.
 
 ## 🚀 Get started
 
 | I want to… | Go to |
 |---|---|
 | **Buy a board or kit** | [protocentral.com](https://protocentral.com) |
-| **Read the docs & wiring guides** | [protocentral.com/docs](https://protocentral.com/docs) |
-| **Explore HealthyPi** | [protocentral.com/docs](https://protocentral.com/docs) |
-| **See & record your data** | [OpenView 3](https://github.com/Protocentral/protocentral_openview) |
+| **Read the docs** | [protocentral.com/docs](https://protocentral.com/docs) |
+| **See & record my data** | [OpenView 3](https://github.com/Protocentral/protocentral_openview) |
 | **Browse the code** | Pinned repositories below 👇 |
-| **Ask a question / report an issue** | Open an issue on the relevant repo, or start a Discussion |
-
-## 🤝 Contributing
-
-Issues, pull requests and hardware bug reports are welcome across our repos.
-If you've built something with ProtoCentral hardware — a project, a port, a
-teaching module — we'd love to hear about it.
 
 <div align="center">
 
